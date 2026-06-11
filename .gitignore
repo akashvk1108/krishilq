@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+web-dashboard/.env
+web-dashboard/.env.local
+node_modules
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/uploads/
+
+# Node / Flutter
+node_modules/
+web-dashboard/dist/
+mobile/.dart_tool/
+mobile/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

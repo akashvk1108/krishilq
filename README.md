@@ -146,3 +146,4 @@ flutter run
 | GET | /api/v1/dashboard/crop-distribution | Crop analytics |
 | POST | /api/v1/ai/chat | Farmer AI assistant (GPT) |
 | GET | /api/v1/ai/config/public | Public client config |
+# KrishiIQ
